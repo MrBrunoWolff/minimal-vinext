@@ -51,13 +51,13 @@
     "vinext": "latest"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "2.0.0-rc.10",
+    "@cloudflare/vite-plugin": "2.0.3",
     "@cloudflare/workers-types": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
     "@vinext/cloudflare": "latest",
     "@vitejs/plugin-rsc": "latest",
-    "cf": "1.0.0-rc.7",
+    "cf": "1.1.0",
     "knip": "latest",
     "next": "^16.5.1",
     "oxfmt": "latest",
