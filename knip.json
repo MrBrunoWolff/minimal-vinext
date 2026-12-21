@@ -1,4 +1,5 @@
 {
+  "typescript": true,
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "entry": [
     "app/**/{page,layout,loading,error,not-found,template,default,route}.{ts,tsx,js,jsx}",

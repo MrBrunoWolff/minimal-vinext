@@ -29,15 +29,15 @@
     "deploy": "bun run build && cf deploy --prebuilt",
     "typecheck": "vinext typegen && bun run typecheck:only",
     "doctor": "bunx react-doctor -y --no-ami .",
-    "lint": "oxlint --deny-warnings",
-    "lint:fix": "oxlint --fix",
-    "fmt": "oxfmt --write . '!.agents/**' '!.claude/**'",
-    "fmt:check": "oxfmt --check . '!.agents/**' '!.claude/**'",
+    "lint": "bun lint --no-script --type-aware --deny-warnings",
+    "lint:fix": "bun lint --no-script --type-aware --fix",
+    "fmt": "bun fmt --no-script . '!.agents/**' '!.claude/**'",
+    "fmt:check": "bun fmt --no-script --check . '!.agents/**' '!.claude/**'",
     "check": "bun run typegen && bun run --parallel --no-exit-on-error lint fmt:check typecheck:only knip",
     "clean": "rm -rf node_modules/.vite .wrangler dist",
     "knip": "knip --treat-config-hints-as-errors",
     "typegen": "vinext typegen",
-    "typecheck:only": "tsc --noEmit",
+    "typecheck:only": "bun check --no-script",
     "audit": "bun audit --audit-level=high --ignore=GHSA-vfj7-8cjw-p6xm",
     "check:ci": "node scripts/quality.mjs",
     "check:code": "node scripts/quality.mjs code",
@@ -60,10 +60,7 @@
     "cf": "1.2.0",
     "knip": "latest",
     "next": "^16.5.3",
-    "oxfmt": "latest",
-    "oxlint": "latest",
     "react-doctor": "latest",
-    "typescript": "latest",
     "vite": "latest"
   },
   "overrides": {
@@ -78,7 +75,7 @@
     "zod": "4.6.7"
   },
   "engines": {
-    "bun": ">=1.0.0"
+    "bun": ">=1.5.0"
   },
   "packageManager": "bun@1.5.0"
 }
