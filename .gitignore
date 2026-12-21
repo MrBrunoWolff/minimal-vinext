@@ -8,3 +8,6 @@ next-env.d.ts
 *.local
 .env*.local
 .cloudflare/
+
+# Local VS Code MCP servers
+/.vscode/mcp.json
